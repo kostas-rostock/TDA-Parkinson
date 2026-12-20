@@ -8,6 +8,7 @@ rng(7);
 
 %% ==========================
 % FILES + VARIABLES
+% Replace input data path in below parameters
 %% ==========================
 healthyFile    = 'C:\Users\s-dhivlaks\OneDrive\Data Science-2025\Karlstad\Data\Data\gpi2_norm.mat';
 pdFile         = 'C:\Users\s-dhivlaks\OneDrive\Data Science-2025\Karlstad\Data\Data\GPI_park.mat';
